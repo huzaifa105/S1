@@ -1,0 +1,6 @@
+{
+  "name": "Signature One",
+  "description": "Curated Luxury Fragrances - DTC E-commerce & Subscription",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

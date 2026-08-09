@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #050505;
+  --bg-card: #0d0d0e;
+  --bg-card-hover: #141416;
+  --text-primary: #F5F2ED;
+  --text-secondary: #A1A1AA;
+  --accent-amber: #F27D26;
+  --border-dark: #2A2A2A;
+}
+
+body {
+  background-color: #050505;
+  color: #F5F2ED;
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+
+  .silver-border {
+    border: 1px solid #2A2A2A;
+    box-shadow: 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+
+  .silver-border-glow {
+    border: 1px solid rgba(242, 125, 38, 0.3);
+    box-shadow: 0 0 15px rgba(242, 125, 38, 0.08);
+  }
+
+  .silver-gradient-text {
+    background: linear-gradient(135deg, #F5F2ED 0%, #D4D4D8 40%, #A1A1AA 70%, #FFFFFF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .amber-gradient-text {
+    background: linear-gradient(135deg, #F27D26 0%, #FB923C 50%, #F5F2ED 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .silver-gradient-bg {
+    background: linear-gradient(135deg, rgba(245, 242, 237, 0.08) 0%, rgba(200, 210, 220, 0.03) 50%, rgba(242, 125, 38, 0.06) 100%);
+  }
+
+  .metallic-card {
+    background: linear-gradient(180deg, #0d0d0f 0%, #060607 100%);
+    border: 1px solid #2A2A2A;
+  }
+
+  .metallic-card:hover {
+    border-color: rgba(242, 125, 38, 0.4);
+    box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.9), 0 0 20px rgba(242, 125, 38, 0.06);
+  }
+
+  .ivory-section {
+    background-color: #F5F2ED;
+    color: #050505;
+  }
+}
+
+/* Custom scrollbar for dark luxury UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F27D26;
+}
+
